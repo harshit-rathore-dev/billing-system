@@ -1,7 +1,3 @@
-// ===========================================================
-//  BILLING MANAGEMENT SYSTEM  -  C++ OOP Mini Project
-//  Classes : Customer, Product, Inventory, Bill
-// ===========================================================
 #include <iostream>   // cin, cout
 #include <iomanip>    // setw, setprecision, left, right, fixed
 #include <string>     // string, getline
